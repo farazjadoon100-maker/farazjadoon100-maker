@@ -1,16 +1,49 @@
-## Hi there 👋
+# Faraz Ahmed
 
-<!--
-**farazjadoon100-maker/farazjadoon100-maker** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Software Engineering student** at NUML, Rawalpindi, focused on **full-stack web development** and working towards **AI engineering**.
 
-Here are some ideas to get you started:
+I build small, complete projects: tested, documented and deployed where possible.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About me
+
+- BS Software Engineering (BSSE) student at the National University of Modern Languages (NUML), Rawalpindi
+- Completed the Meta Full-Stack Developer Professional Certificate
+- Frontend Development intern in the CodeAlpha internship program
+- Currently learning: Python for AI, and back-end development with Django REST Framework
+
+## Skills
+
+| Area | Used in my projects | Practised in coursework |
+| --- | --- | --- |
+| Frontend | HTML5, CSS3, JavaScript (ES6), React | |
+| Backend | | Python, Django, Django REST Framework |
+| Databases | MySQL, SQL | |
+| Other languages | C# (Windows Forms) | |
+| Tools | Git, GitHub, VS Code, Visual Studio, Vite, Jest | |
+
+## Selected projects
+
+| Project | What it is | Tech | Live |
+| --- | --- | --- | --- |
+| [little-lemon-capstone](https://github.com/farazjadoon100-maker/little-lemon-capstone) | Restaurant table-reservation app with form validation, routing and 71 unit tests | React, React Router, Vite, Jest | |
+| [CodeAlpha_Portfolio](https://github.com/farazjadoon100-maker/CodeAlpha_Portfolio) | Responsive single-page personal portfolio | HTML, CSS, JavaScript | [Demo](https://farazjadoon100-maker.github.io/CodeAlpha_Portfolio/) |
+| [CodeAlpha_Calculator](https://github.com/farazjadoon100-maker/CodeAlpha_Calculator) | Calculator with keyboard support and a hand-written expression parser (no `eval`) | HTML, CSS, JavaScript | [Demo](https://farazjadoon100-maker.github.io/CodeAlpha_Calculator/) |
+| [CodeAlpha_ImageGallery](https://github.com/farazjadoon100-maker/CodeAlpha_ImageGallery) | Image gallery with lightbox, category filters, keyboard and swipe navigation | HTML, CSS, JavaScript | [Demo](https://farazjadoon100-maker.github.io/CodeAlpha_ImageGallery/) |
+
+## Certificates
+
+- Meta Full-Stack Developer Professional Certificate
+- Meta Front-End Developer Professional Certificate ([verify](https://coursera.org/verify/professional-cert/KM263XVMTQ8E))
+- IBM Software Engineering
+- Meta Database Engineer Professional Certificate (in progress)
+
+## Current goals
+
+- Publish my back-end (Django REST Framework) and database (C# + MySQL) projects
+- Build my first Python and machine learning projects
+- Connect a React front end to a real API of my own
+
+## Contact
+
+- LinkedIn: [faraz-ahmed-a6b543404](https://www.linkedin.com/in/faraz-ahmed-a6b543404)
+- Portfolio: [farazjadoon100-maker.github.io/CodeAlpha_Portfolio](https://farazjadoon100-maker.github.io/CodeAlpha_Portfolio/)
