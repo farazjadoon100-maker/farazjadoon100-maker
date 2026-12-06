@@ -26,6 +26,7 @@ I build small, complete projects: tested, documented and deployed where possible
 | Project | What it is | Tech | Live |
 | --- | --- | --- | --- |
 | [little-lemon-capstone](https://github.com/farazjadoon100-maker/little-lemon-capstone) | Restaurant table-reservation app with form validation, routing and 71 unit tests | React, React Router, Vite, Jest | |
+| [BloodBankManagementSystem](https://github.com/farazjadoon100-maker/BloodBankManagementSystem) | Desktop app for managing blood donor records: add, update, delete and search, with a layered design and parameterised SQL | C#, Windows Forms, MySQL, ADO.NET | |
 | [CodeAlpha_Portfolio](https://github.com/farazjadoon100-maker/CodeAlpha_Portfolio) | Responsive single-page personal portfolio | HTML, CSS, JavaScript | [Demo](https://farazjadoon100-maker.github.io/CodeAlpha_Portfolio/) |
 | [CodeAlpha_Calculator](https://github.com/farazjadoon100-maker/CodeAlpha_Calculator) | Calculator with keyboard support and a hand-written expression parser (no `eval`) | HTML, CSS, JavaScript | [Demo](https://farazjadoon100-maker.github.io/CodeAlpha_Calculator/) |
 | [CodeAlpha_ImageGallery](https://github.com/farazjadoon100-maker/CodeAlpha_ImageGallery) | Image gallery with lightbox, category filters, keyboard and swipe navigation | HTML, CSS, JavaScript | [Demo](https://farazjadoon100-maker.github.io/CodeAlpha_ImageGallery/) |
@@ -39,7 +40,7 @@ I build small, complete projects: tested, documented and deployed where possible
 
 ## Current goals
 
-- Publish my back-end (Django REST Framework) and database (C# + MySQL) projects
+- Publish my back-end project (Django REST Framework API)
 - Build my first Python and machine learning projects
 - Connect a React front end to a real API of my own
 
